@@ -170,14 +170,6 @@ Check if the schema and the scope still exist. The schema is stored in the datab
 - You can create a new schema and scope and repeat the API request method.  
 - You can then protect the individual design elements of your database, including the new schema you created. For more information, see the [related topic](https://help.hcl-software.com/dom_designer/14.0.0/basic/H_TO_COPY_AN_INDIVIDUAL_DESIGN_ELEMENT_STEPS_MIDTOPIC_182746832029234956.html) in the *Domino Designer* documentation.
 
-## Unable to start the Domino REST API Domino task after updating configuration to use https
-
-The `KeepManagementURL` setting in your `notes.ini` is the URL needed for the Domino REST API Domino task to talk to the Java side of Domino REST API. By default, this is set to `http`.
-
-**Solution**
-
-After updating the URL to `https`, run `load restapi`. For more information, see [Domino REST API task](../references/usingdominorestapi/restapitask.md).
-
 ## User ID and password being requested repeatedly when using Notes for Domino REST API testing
 
 Sometimes on the initial starting up of the Domino REST API or creation of `KeepConfig` and `KeepAgents` databases, or doing things like creating a folder in mail database, you are prompted for user ID and password repeatedly. This happens if the **Don't prompt for a password** checkbox under **User Security** isn't selected or if it gets reset based on the organization's policy.
