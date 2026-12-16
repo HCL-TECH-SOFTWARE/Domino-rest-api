@@ -1,5 +1,9 @@
 # Create symlink for Domino 14 and Domino REST API
 
+!!! warning "Important"
+
+    This guide **applies only to HCL Domino 14.0 running on Windows**. It does not apply to subsequent point releases, Fix Packs, or other operating systems.
+
 When using Domino 14.0 with Domino REST API on Windows, 2 files need to be symbolically linked (symlink) to the `(DominoDir)\jvm\bin` directory.
 
 ## About this task
