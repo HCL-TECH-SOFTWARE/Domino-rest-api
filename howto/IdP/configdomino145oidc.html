@@ -31,7 +31,7 @@
     
     
       
-        <title>Configure Domino REST API to use Domino 14.5 as OIDC provider - HCL Domino REST API Documentation</title>
+        <title>Configure Domino REST API to use Domino 14.5 as an OIDC provider - HCL Domino REST API Documentation</title>
       
     
     
@@ -85,7 +85,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#configure-domino-rest-api-to-use-domino-145-as-oidc-provider" class="md-skip">
+        <a href="#configure-domino-rest-api-to-use-domino-145-as-an-oidc-provider" class="md-skip">
           Skip to content
         </a>
       
@@ -174,7 +174,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Configure Domino REST API to use Domino 14.5 as OIDC provider
+              Configure Domino REST API to use Domino 14.5 as an OIDC provider
             
           </span>
         </div>
@@ -3361,7 +3361,7 @@
   <span class="md-ellipsis">
     
   
-    Configure Domino REST API to use Domino 14.5 as OIDC provider
+    Configure Domino REST API to use Domino 14.5 as an OIDC provider
   
 
     
@@ -3379,7 +3379,7 @@
   <span class="md-ellipsis">
     
   
-    Configure Domino REST API to use Domino 14.5 as OIDC provider
+    Configure Domino REST API to use Domino 14.5 as an OIDC provider
   
 
     
@@ -3415,6 +3415,34 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="About this task">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#understanding-the-terms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Understanding the terms
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -3425,6 +3453,34 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Before you begin">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#two-internet-sites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Two Internet sites
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#matching-configuration-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Matching configuration values
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -3437,13 +3493,124 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Procedure">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-create-the-internet-site-documents-in-the-domino-directory-namesnsf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Create the Internet site documents in the Domino Directory (names.nsf)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Create the Internet site documents in the Domino Directory (names.nsf)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1a-create-the-oidc-provider-internet-site-document" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1a. Create the OIDC provider Internet site document
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1b-create-the-oidc-placeholder-internet-site-document" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1b. Create the OIDC placeholder Internet site document
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-create-the-domino-oidc-provider" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Create the Domino OIDC provider
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-select-the-domino-oidc-provider-in-the-oidc-provider-internet-site-document" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Select the Domino OIDC provider in the OIDC provider Internet site document
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-register-an-oauth-client" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Register an OAuth client
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-configure-a-trusted-oidc-provider" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Configure a trusted OIDC provider
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-configure-domino-rest-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Configure Domino REST API
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7-restart" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Restart
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
-  <a href="#additional-information" class="md-nav__link">
+  <a href="#test-and-troubleshoot" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Additional information
+        Test and troubleshoot
       
     </span>
   </a>
@@ -7810,6 +7977,34 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="About this task">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#understanding-the-terms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Understanding the terms
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -7820,6 +8015,34 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Before you begin">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#two-internet-sites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Two Internet sites
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#matching-configuration-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Matching configuration values
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -7832,13 +8055,124 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Procedure">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-create-the-internet-site-documents-in-the-domino-directory-namesnsf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Create the Internet site documents in the Domino Directory (names.nsf)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Create the Internet site documents in the Domino Directory (names.nsf)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1a-create-the-oidc-provider-internet-site-document" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1a. Create the OIDC provider Internet site document
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1b-create-the-oidc-placeholder-internet-site-document" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1b. Create the OIDC placeholder Internet site document
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-create-the-domino-oidc-provider" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Create the Domino OIDC provider
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-select-the-domino-oidc-provider-in-the-oidc-provider-internet-site-document" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Select the Domino OIDC provider in the OIDC provider Internet site document
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-register-an-oauth-client" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Register an OAuth client
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-configure-a-trusted-oidc-provider" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Configure a trusted OIDC provider
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-configure-domino-rest-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Configure Domino REST API
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7-restart" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Restart
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
-  <a href="#additional-information" class="md-nav__link">
+  <a href="#test-and-troubleshoot" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Additional information
+        Test and troubleshoot
       
     </span>
   </a>
@@ -7931,71 +8265,860 @@
   
 
 
-<h1 id="configure-domino-rest-api-to-use-domino-145-as-oidc-provider">Configure Domino REST API to use Domino 14.5 as OIDC provider</h1>
+<h1 id="configure-domino-rest-api-to-use-domino-145-as-an-oidc-provider">Configure Domino REST API to use Domino 14.5 as an OIDC provider</h1>
 <h2 id="about-this-task">About this task</h2>
 <p>This guide walks you through configuring HCL Domino 14.5 as an OIDC provider and setting up the Domino REST API to trust it on a single Domino server.</p>
-<h2 id="before-you-begin">Before you begin</h2>
+<div class="admonition warning">
+<p class="admonition-title">Important</p>
+<p>All names in this guide, such as <code>company.com</code>, <code>Domino01/Company</code>, <code>my-app-client</code>, are only examples. You must replace them with your own.</p>
+</div>
+<!--## What you are building-->
+
+<h3 id="overview">Overview</h3>
+<p>One Domino 14.5 server plays two roles at once:</p>
 <ul>
-<li>Ensure that Domino 14.5 is installed.</li>
-<li>Ensure that Domino REST API v1.1.4 or later is installed.</li>
+<li><strong>Token issuer (OIDC provider)</strong>: it signs users in and hands out tokens. It's reached at its own host name, for example, <code>auth.company.com</code>.</li>
+<li><strong>Token consumer</strong>: the Domino REST API receives API calls containing these tokens and determines whether to trust them.</li>
 </ul>
-<h2 id="procedure">Procedure</h2>
+<p><strong>Runtime: how a token is obtained and used.</strong></p>
+<pre class="mermaid"><code>sequenceDiagram
+    participant C as Client app&lt;br/&gt;(browser / script)
+    participant P as OIDC provider&lt;br/&gt;auth.company.com
+    participant R as Domino REST API
+    C-&gt;&gt;P: 1. Sign in and request a token&lt;br/&gt;(client ID + secret, scope, audience)
+    P--&gt;&gt;C: 2. Token (aud, scope)
+    C-&gt;&gt;R: 3. API call with Bearer token
+    R-&gt;&gt;P: 4. Check the token against providerUrl, scope, aud</code></pre>
+<!--**Configuration: what trusts what.** Dotted arrows are configuration links, not traffic.-->
+<p><strong>Configuration: establishing trust relationships.</strong></p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Make sure Internet site documents are enabled in the server document.</p>
+<p>The dotted arrows represent configuration links, not traffic. </p>
 </div>
+<pre class="mermaid"><code>flowchart LR
+    subgraph D["Domino 14.5 server  (Domino01/Company)"]
+      T["Trusted OIDC provider entry&lt;br/&gt;(step 5, idpcat.nsf)"]
+      P["OIDC provider site&lt;br/&gt;auth.company.com"]
+      S["Placeholder site&lt;br/&gt;trustedsite.company.com"]
+      R["Domino REST API&lt;br/&gt;keepconfig.d JSON (step 6)"]
+    end
+    T -. "trusts tokens issued by" .-&gt; P
+    T -. "lists this host name; Domino needs&lt;br/&gt;a mapped site to trust against" .-&gt; S
+    R -. "providerUrl, scope, aud&lt;br/&gt;point at" .-&gt; P</code></pre>
+<p>Nothing is sent to the placeholder site at runtime. It exists so Domino has a regular site to anchor the trust defined in the trusted OIDC provider entry (step <a href="#5-configure-a-trusted-oidc-provider">5</a>). An existing suitable site can take this role, see <a href="#two-internet-sites">Two Internet sites</a> for details.</p>
+<!--## The pieces, in plain terms-->
+<h3 id="understanding-the-terms">Understanding the terms</h3>
+<!--This table separates the similar-sounding pieces. Each one is created exactly once. The **Stored in** column shows which Domino database holds it, which is where you create or find it.-->
+<p>The table distinguishes between similar-sounding components. Each component is created only once. The <strong>Stored in</strong> column identifies the Domino database where the component is created or stored.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Component</th>
+<th style="text-align: left;">Description</th>
+<th style="text-align: left;">Stored in</th>
+<th style="text-align: left;">In this guide</th>
+<th style="text-align: left;">Referenced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Server document</td>
+<td style="text-align: left;">Your Domino server's configuration. Internet site documents must be enabled here.</td>
+<td style="text-align: left;"><code>names.nsf</code></td>
+<td style="text-align: left;">Your server</td>
+<td style="text-align: left;"><a href="#before-you-begin">Before you begin</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">OIDC provider site (Internet site document)</td>
+<td style="text-align: left;">The host name where sign-in and token requests land</td>
+<td style="text-align: left;"><code>names.nsf</code></td>
+<td style="text-align: left;"><code>auth.company.com</code>, the descriptive name of the OIDC provider site.</td>
+<td style="text-align: left;"><a href="#1a-create-the-oidc-provider-internet-site-document">1a</a>, <a href="#3-select-the-domino-oidc-provider-in-the-oidc-provider-internet-site-document">3</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">OIDC placeholder site (Internet site document)</td>
+<td style="text-align: left;">A regular web site on the same server that Domino trusts against. Create it only if you don't already have a suitable site. See <a href="#two-internet-sites">Two Internet sites</a> for more information.</td>
+<td style="text-align: left;"><code>names.nsf</code></td>
+<td style="text-align: left;"><code>trustedsite.company.com</code>, the descriptive name of the OIDC placeholder site.</td>
+<td style="text-align: left;"><a href="#1b-create-the-oidc-placeholder-internet-site-document">1b</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Domino OIDC provider</td>
+<td style="text-align: left;">The token-issuing service, attached to the OIDC provider site.</td>
+<td style="text-align: left;"><code>idpcat.nsf</code></td>
+<td style="text-align: left;">Provider on <code>auth.company.com</code></td>
+<td style="text-align: left;"><a href="#2-create-the-domino-oidc-provider">2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Registered OAuth client</td>
+<td style="text-align: left;">The identity of <em>your application</em>, its ID, secret, and allowed audience and scope.</td>
+<td style="text-align: left;"><code>idpcat.nsf</code></td>
+<td style="text-align: left;"><code>my-app-client</code></td>
+<td style="text-align: left;"><a href="#4-register-an-oauth-client">4</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Trusted OIDC provider</td>
+<td style="text-align: left;">Domino's own list entry saying <em>tokens from this issuer are acceptable</em>.</td>
+<td style="text-align: left;"><code>idpcat.nsf</code></td>
+<td style="text-align: left;">Base URL <code>https://auth.company.com/auth/protocol/oidc</code></td>
+<td style="text-align: left;"><a href="#5-configure-a-trusted-oidc-provider">5</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Domino REST API configuration</td>
+<td style="text-align: left;">Specifies which issuer, scopes, and audience the REST API accepts.</td>
+<td style="text-align: left;">JSON file in <code>keepconfig.d</code><br><br><code>keepconfig.d</code> isn't a Domino database, but a directory. Refer to the <a href="../../references/standards.html#keepconfigd">Glossary</a> for more details.</td>
+<td style="text-align: left;"><code>domino-oidc-idpcat</code></td>
+<td style="text-align: left;"><a href="#6-configure-domino-rest-api">6</a></td>
+</tr>
+</tbody>
+</table>
+<p>TLS certificates and configuration are in <code>certstore.nsf</code>. <!--Step 6 is restart and test.--></p>
+<h2 id="before-you-begin">Before you begin</h2>
+<ul>
+<li>Domino 14.5 installed.</li>
+<li>Domino REST API v1.1.4 or later installed.</li>
+<li>Internet site documents enabled in the Server document in the Domino Directory (<code>names.nsf</code>). For more information, see <a href="https://help.hcl-software.com/domino/14.5.1/admin/inst_enablinginternetsitesonaserver_t.html?hl=enabling%2Cinternet%2Csites%2Cserver" rel="noopener noreferrer" target="_blank" title="Opens a new tab">Enable Internet sites on a server</a>&nbsp;<img alt="link image" src="../../assets/images/external-link.svg" style="height:15px;width:15px" /></li>
+<li>
+<p>You have two host names that resolve to <strong>this</strong> Domino server, each covered by a usable TLS certificate in <code>certstore.nsf</code>: <code>auth.company.com</code> and <code>trustedsite.company.com</code> in this guide.</p>
+<p>If you already have a suitable Internet site, its host name replaces <code>trustedsite.company.com</code>. For more information, see <a href="#two-internet-sites">Two Internet sites</a>. A wildcard certificate such as <code>*.company.com</code> covers both.</p>
+</li>
+</ul>
+<h3 id="two-internet-sites">Two Internet sites</h3>
+<p>Domino needs two Internet site documents mapped to the same server. One is the <em>OIDC provider site</em>, and the other is the <em>OIDC placeholder site</em>, which is a site for Domino to trust against.</p>
+<p><strong>You only need to create the <em>OIDC placeholder site</em> if you don't already have a suitable site</strong>. An existing Internet site document can serve as the <em>OIDC placeholder site</em> if it satisfies <strong>all</strong> of the following conditions:</p>
+<ul>
+<li>It's mapped to this server.</li>
+<li>It has a host name that points to this server.</li>
+<li>It has a usable TLS certificate. See <a href="#before-you-begin">Before you begin</a> for details.</li>
+</ul>
+<p>If you already have one, skip <!--step 1b--> the step for creating <em>OIDC placeholder site</em> and use that site's host name wherever this guide uses <code>trustedsite.company.com</code> in step <a href="#5-configure-a-trusted-oidc-provider">5</a>. The <em>OIDC provider site</em> can't fill this role, so it's always needed in addition.</p>
+<p>Give the sites descriptive names that show their roles.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parameter</th>
+<th style="text-align: left;">OIDC Provider Site</th>
+<th style="text-align: left;">OIDC Placeholder Site</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Role</td>
+<td style="text-align: left;">Where users sign in and tokens are issued</td>
+<td style="text-align: left;">A regular web site on the same server for Domino to trust against. Skip if you already have a suitable site.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Host name</td>
+<td style="text-align: left;"><code>auth.company.com</code></td>
+<td style="text-align: left;"><code>trustedsite.company.com</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">Domino OIDC provider hostname field</td>
+<td style="text-align: left;"><code>auth.company.com</code><br><br>It's selected after the provider is created in step <a href="#3-select-the-domino-oidc-provider-in-the-oidc-provider-internet-site-document">3</a>.</td>
+<td style="text-align: left;"><code>None</code></td>
+</tr>
+</tbody>
+</table>
+<!--### Values that must match (the cheat sheet)-->
+<h3 id="matching-configuration-values">Matching configuration values</h3>
+<p>Most failures happen when values of these parameters don't match. Refer to the following table to make sure that those parameter values match.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The parameters in the table are highlighted by <span style="color: green; font-weight: bold;">green</span> boxes in the screenshots.</p>
+</div>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parameter</th>
+<th style="text-align: left;">Set in</th>
+<th style="text-align: left;">Must equal</th>
+<th style="text-align: left;">Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">OIDC host name</td>
+<td style="text-align: left;">step <a href="#1a-create-the-oidc-provider-internet-site-document">1a</a>: <em>Host names</em><br><br>step <a href="#3-select-the-domino-oidc-provider-in-the-oidc-provider-internet-site-document">3</a>: <em>Domino OIDC provider hostname</em></td>
+<td style="text-align: left;">step <a href="#2-create-the-domino-oidc-provider">2</a> <em>Internet site</em><br><br>step <a href="#4-register-an-oauth-client">4</a> <em>Domino OIDC provider</em><br><br>step <a href="#5-configure-a-trusted-oidc-provider">5</a> <em>Provider name</em></td>
+<td style="text-align: left;"><code>auth.company.com</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">Provider base URL</td>
+<td style="text-align: left;">step <a href="#5-configure-a-trusted-oidc-provider">5</a>: <em>Base URL</em></td>
+<td style="text-align: left;">step <a href="#6-configure-domino-rest-api">6</a>: <code>providerUrl</code></td>
+<td style="text-align: left;"><code>https://auth.company.com/auth/protocol/oidc</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">Audience</td>
+<td style="text-align: left;">step <a href="#4-register-an-oauth-client">4</a>: <em>Audience(s)</em></td>
+<td style="text-align: left;">step <a href="#6-configure-domino-rest-api">6</a>: <code>aud</code></td>
+<td style="text-align: left;"><code>some-audience</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">Scope</td>
+<td style="text-align: left;">step <a href="#4-register-an-oauth-client">4</a>: <em>Scope(s)</em></td>
+<td style="text-align: left;">step <a href="#6-configure-domino-rest-api">6</a>: <code>scope</code> must be a scope included in the token</td>
+<td style="text-align: left;"><code>$DATA</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">Placeholder site host name</td>
+<td style="text-align: left;">step <a href="#1b-create-the-oidc-placeholder-internet-site-document">1b</a>: placeholder site or your existing suitable site</td>
+<td style="text-align: left;">step <a href="#5-configure-a-trusted-oidc-provider">5</a>: <em>Host names or addresses mapped to this site</em></td>
+<td style="text-align: left;"><code>trustedsite.company.com</code></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>The audience can be any value, provided it is the <strong>same</strong> in the OAuth client and REST API JSON.</p>
+</div>
+<h2 id="procedure">Procedure</h2>
+<div class="admonition tip">
+<p class="admonition-title">Annotated screenshot legend</p>
+<ul>
+<li>🟥 red box: a value you set or choose. </li>
+<li>🟩 green box: a value that must match another step. </li>
+<li>🟧 orange box: a value you set later, after a step that follows.  </li>
+<li>The numbers in the screenshots correspond to the rows in the table below each image.</li>
+</ul>
+</div>
+<h3 id="1-create-the-internet-site-documents-in-the-domino-directory-namesnsf">1. Create the Internet site documents in the Domino Directory (names.nsf)</h3>
+<!--
+> **Order matters for the OIDC Provider Site.** The site and the Domino OIDC provider each need the other, so you cannot finish either one first:
+> 1. **Step 1a:** create the OIDC Provider Site, leaving *Domino OIDC provider hostname* as `None` (the provider doesn't exist yet).
+> 2. **Step 2a:** create the Domino OIDC provider, selecting the OIDC Provider Site.
+> 3. **Step 2b:** go back and edit the OIDC Provider Site to select the provider.
+
+**Where:** Domino Directory (`names.nsf`), Internet Site documents. The server's TLS certificates are in `certstore.nsf`.
+
+**Why two sites, and when you can skip 1b:** see [Two Internet sites](#two-internet-sites) above.-->
+
+<h4 id="1a-create-the-oidc-provider-internet-site-document">1a. Create the OIDC provider Internet site document</h4>
+<!-- (`auth.company.com`): first pass-->
 <ol>
+<li>From the <strong>Domino Administrator</strong>, open the Domino Directory (<code>names.nsf</code>).</li>
+<li>Go to <strong>Configuration</strong>&rarr;<strong>Web</strong>&rarr;<strong>Internet Sites</strong>, and select <strong>Add Internet Site</strong>&rarr;<strong>Web</strong>.</li>
 <li>
-<p>Create two Internet site documents in the Domino Directory (<code>names.nsf</code>), one for the OIDC provider and another one as a placeholder website to trust it.</p>
-<p>Domino requires at least one Internet site document mapped to the server to be configured for it to trust. The Internet site document for the OIDC provider cannot serve this role, so you need a second one.</p>
-<p>The configured host names in the Internet site documents must point to the same server and also have usable TLS certificates in <code>certstore.nsf</code>.</p>
-<p>For details on creating Internet site documents, see <a href="https://help.hcl-software.com/domino/14.5.0/admin/secu_configure_domino_as_oidc_provider.html?scLang=en#secu_configure_domino_as_oidc_provider__section_hll_1t5_ncc" rel="noopener noreferrer" target="_blank" title="Opens a new tab">Preparing the OIDC provider's Internet Site document</a>&nbsp;<img alt="link image" src="../../assets/images/external-link.svg" style="height:15px;width:15px" /> topic in the Domino documentation.</p>
-<p>Expand the sections and use the following images as references when creating the Internet site documents.</p>
-<details class="example">
-<summary>Example: Internet site document for OIDC Provider</summary>
-<p><img alt="Domino OIDC Provider" src="../../assets/images/domino145oidc1.png" /></p>
-<p><img alt="Domino OIDC Provider" src="../../assets/images/domino145oidc2.png" /></p>
-<p><img alt="Domino OIDC Provider" src="../../assets/images/domino145oidc3.png" /></p>
-</details>
-<details class="example">
-<summary>Example: Internet site document for placeholder client site</summary>
-<p><img alt="Domino OIDC Provider" src="../../assets/images/domino145oidc4.png" /></p>
-<p><img alt="Domino OIDC Provider" src="../../assets/images/domino145oidc5.png" /></p>
-</details>
+<p>Select the <strong>Basics</strong> tab, and fill out the fields. Refer to the example values in the screenshot and table.</p>
+<p><img alt="Basics tab of the OIDC Provider Site" src="../../assets/images/step-1-annotated.png" /></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">#</th>
+<th style="text-align: left;">Field</th>
+<th style="text-align: left;">Value to set</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">Descriptive name for this site</td>
+<td style="text-align: left;"><code>OIDC Provider Site</code> or anything that shows the role</td>
+</tr>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">Host names or addresses mapped to this site</td>
+<td style="text-align: left;"><code>auth.company.com</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">Domino servers that host this site</td>
+<td style="text-align: left;">Your server, for example <code>Domino01/Company</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">Domino OIDC provider hostname</td>
+<td style="text-align: left;">Leave as <code>None</code> for now.<br><br><strong>You only set it to <code>auth.company.com</code> in step <a href="#3-select-the-domino-oidc-provider-in-the-oidc-provider-internet-site-document">3</a></strong>.<br><br>The screenshot shows the finished result after completing step 3.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>As shown in the example screenshot, the value of the <strong>Use this web site to handle requests which cannot be mapped to any other web sites</strong> field is set to <strong>No</strong>. <!--(only one site may be Yes).--></p>
+</div>
 </li>
 <li>
-<p>Create a Domino OIDC provider.</p>
-<p>Refer to the procedure for <a href="https://help.hcl-software.com/domino/14.5.0/admin/secu_configure_domino_as_oidc_provider.html?scLang=en#secu_configure_domino_as_oidc_provider__section_mf1_1t5_ncc" rel="noopener noreferrer" target="_blank" title="Opens a new tab">creating a Domino OIDC provider</a>&nbsp;<img alt="link image" src="../../assets/images/external-link.svg" style="height:15px;width:15px" /> in the Domino documentation for specific details.</p>
-<p>You can use the following example image as reference when creating the Domino OIDC provider.</p>
-<p><img alt="Domino OIDC Provider" src="../../assets/images/domino145oidc6.png" style="height:60%;width:60%" /></p>
+<p>Select the <strong>Domino Web Engine</strong> tab, and fill out the fields. Refer to the example values in the screenshot and table.</p>
+<p><img alt="Domino Web Engine tab of the OIDC Provider Site" src="../../assets/images/step-2-annotated.png" /></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">#</th>
+<th style="text-align: left;">Field</th>
+<th style="text-align: left;">Example value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">Session authentication</td>
+<td style="text-align: left;">Single Server</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">Force login on TLS</td>
+<td style="text-align: left;">Yes</td>
+</tr>
+</tbody>
+</table>
 </li>
 <li>
-<p>Register an OAuth client.</p>
-<p>Refer to the procedure for <a href="https://help.hcl-software.com/domino/14.5.0/admin/secu_register_oauth_client.html" rel="noopener noreferrer" target="_blank" title="Opens a new tab">registering a new OAuth client</a>&nbsp;<img alt="link image" src="../../assets/images/external-link.svg" style="height:15px;width:15px" /> in the Domino documentation for specific details.</p>
-<p>You can use the following example image as reference when registering an OAuth client.</p>
-<p><img alt="Registered OAuth Client" src="../../assets/images/domino145oidc7.png" style="height:60%;width:60%" /></p>
+<p>Select the <strong>Security</strong> tab, and fill out the fields. Refer to the example values in the screenshot and table.</p>
+<p><img alt="Security tab of the OIDC Provider Site" src="../../assets/images/step-3-annotated.png" /></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">#</th>
+<th style="text-align: left;">Field</th>
+<th style="text-align: left;">Example value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">TCP Authentication&rarr;Anonymous</td>
+<td style="text-align: left;">No</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">TLS Authentication&rarr;Anonymous</td>
+<td style="text-align: left;">No</td>
+</tr>
+<tr>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">TLS Authentication&rarr;Name &amp; password</td>
+<td style="text-align: left;">Yes</td>
+</tr>
+</tbody>
+</table>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
 <ul>
-<li>For <strong>Audience(s)</strong>, you can set the value to any value as long as you use the same value later when configuring Domino REST API as shown in the example configuration below. </li>
-<li>For <strong>Scope(s)</strong>, <code>$DATA</code> is useful for the Domino REST API as it allows you to access everything you have access rights to. You can also narrow it down to give per-app access.</li>
-<li>For <strong>Redirect URI(s)</strong>, you can set them to your actual login flow destination. </li>
+<li>Leave the value of the <strong>Key file name</strong> field under <strong>TLS Options</strong> to its default value of <code>keyfile.kyr</code>.</li>
+<li>Under <strong>TLS Authentication</strong>, set <strong>Client Certificate</strong> to <em>No</em>, <strong>Bearer token (JWT)</strong> to <em>No</em>, and <strong>Passkey (WebAuthn)</strong> to <em>Yes</em>.</li>
+<li>Under <strong>TCP Authentication</strong>, set <strong>Name &amp; password</strong> to <em>No</em> and <strong>Redirect TCP to TLS</strong> to <em>Yes</em>.</li>
 </ul>
 </div>
 </li>
 <li>
-<p>Configure a trusted OIDC provider.</p>
-<p>Refer to the procedure for <a href="https://help.hcl-software.com/domino/14.5.0/admin/secu_config_http_bearer_auth_t.html?hl=configuring%2Ctrusted%2Coidc%2Cproviders" rel="noopener noreferrer" target="_blank" title="Opens a new tab">configuring trusted OIDC providers</a>&nbsp;<img alt="link image" src="../../assets/images/external-link.svg" style="height:15px;width:15px" /> in the Domino documentation for specific details.</p>
-<p>You can use the following example image as reference when configuring the trusted OIDC provider.</p>
-<p><img alt="Trusted OIDC provider" src="../../assets/images/domino145oidc8.png" /></p>
+<p>Save and close the document.</p>
+</li>
+</ol>
+<!--### 1b. OIDC Placeholder Site (`trustedsite.company.com`)-->
+<h4 id="1b-create-the-oidc-placeholder-internet-site-document">1b. Create the OIDC placeholder Internet site document</h4>
+<div class="admonition warning">
+<p class="admonition-title">Important</p>
+<p>Only create this site document if you don't already have a suitable Internet site. See <a href="#two-internet-sites">Two Internet sites</a> for details. Otherwise, skip this step and use your existing site's host name in step <a href="#5-configure-a-trusted-oidc-provider">5</a>.</p>
+</div>
+<ol>
+<li>From the Domino Administrator, open the Domino Directory (names.nsf).</li>
+<li>Go to <strong>Configuration</strong>&rarr;<strong>Web</strong>&rarr;<strong>Internet Sites</strong>, and select <strong>Add Internet Site</strong>&rarr;<strong>Web</strong>.</li>
+<li>
+<p>Select the <strong>Basics</strong> tab, and fill out the relevant fields. Refer to the example values in the screenshot and table.</p>
+<p><img alt="Basics tab of the OIDC Placeholder Site" src="../../assets/images/step-4-annotated.png" /></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">#</th>
+<th style="text-align: left;">Field</th>
+<th style="text-align: left;">Value to set</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">Descriptive name for this site</td>
+<td style="text-align: left;"><code>OIDC Placeholder Site</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">Host names or addresses mapped to this site</td>
+<td style="text-align: left;">A <strong>different</strong> host name for the same server (example <code>trustedsite.company.com</code>, plus an IP address such as <code>192.0.2.10</code> if you use one)</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">Domino servers that host this site</td>
+<td style="text-align: left;">Same server as <a href="#1a-create-the-oidc-provider-internet-site-document">1a</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">Domino OIDC provider hostname</td>
+<td style="text-align: left;"><strong>Leave as <code>None</code>.</strong> The example shows the field greyed out.</td>
+</tr>
+</tbody>
+</table>
 </li>
 <li>
-<p>Configure Domino REST API to use the configured trusted OIDC provider.</p>
+<p>Select the <strong>Security</strong> tab, and fill out the relevant fields. Refer to the example values in the screenshot and table.</p>
+<p><img alt="Security tab of the OIDC Placeholder Site" src="../../assets/images/step-5-annotated.png" /></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">#</th>
+<th style="text-align: left;">Field</th>
+<th style="text-align: left;">Example value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">TLS Authentication&rarr;Name &amp; password</td>
+<td style="text-align: left;">Yes</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">TLS Authentication&rarr;Bearer token (JWT)</td>
+<td style="text-align: left;">Yes<br><br>Note: This field has a value of <strong>No</strong> on the OIDC provider Internet site document.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<ul>
+<li>Leave the value of the <strong>Key file name</strong> field under <strong>TLS Options</strong> to its default value of <code>keyfile.kyr</code>.</li>
+<li>Under <strong>TCP Authentication</strong>, set <strong>Anonymous</strong> to <em>Yes</em> and <strong>Redirect TCP to TLS</strong> to <em>No</em>.</li>
+<li>Under <strong>TLS Authentication</strong>, set <strong>Anonymous</strong> to <em>Yes</em>.</li>
+</ul>
+</div>
+</li>
+<li>
+<p>Save and close the document.</p>
+</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Quick check</p>
+<p>The table highlights the key field value differences between the two Internet site documents.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Field</th>
+<th style="text-align: left;">OIDC provider Internet site document</th>
+<th style="text-align: left;">OIDC placeholder Internet site document</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Domino OIDC provider hostname</td>
+<td style="text-align: left;"><code>auth.company.com</code></td>
+<td style="text-align: left;"><code>None</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">TCP Authentication&rarr;Anonymous</td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;">Yes</td>
+</tr>
+<tr>
+<td style="text-align: left;">TLS Authentication&rarr;Anonymous</td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;">Yes</td>
+</tr>
+<tr>
+<td style="text-align: left;">TLS Authentication&rarr;Bearer token (JWT)</td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;">Yes</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- **Quick check:** the two sites differ in their host name, *Domino OIDC provider hostname* (`auth.company.com` vs. `None`), Anonymous (No on the OIDC Provider Site, Yes on the example placeholder) and *Bearer token (JWT)* (No vs. Yes).
+
+<!--Domino reference: *Preparing the OIDC provider's Internet Site document* (Domino 14.5 documentation).-->
+
+<h3 id="2-create-the-domino-oidc-provider">2. Create the Domino OIDC provider</h3>
+<ol>
+<li>Open the IdP Catalog application (<code>idpcat.nsf</code>).</li>
+<li>Select the <strong>Domino OIDC Provider</strong> tab, and then click <strong>Add Domino OIDC Provider</strong> in the header.</li>
+<li>
+<p>Under <strong>Basics</strong>, fill out the relevant fields. Refer to the example values in the screenshot and the table.</p>
+<p><img alt="Domino OIDC Provider document" src="../../assets/images/step-6-annotated.png" /></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">#</th>
+<th style="text-align: left;">Field</th>
+<th style="text-align: left;">Value to set</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">Internet site</td>
+<td style="text-align: left;"><code>auth.company.com</code><br><br>The OIDC provider site from step <a href="#1a-create-the-oidc-provider-internet-site-document">1a</a>. It can only be selected because you created the site first.</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">Primary Domino server</td>
+<td style="text-align: left;">Your server - for example <code>Domino01/Company</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">Domino servers</td>
+<td style="text-align: left;">Your server</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p>Save and close the document.</p>
+</li>
+</ol>
+<h3 id="3-select-the-domino-oidc-provider-in-the-oidc-provider-internet-site-document">3. Select the Domino OIDC provider in the OIDC provider Internet site document</h3>
+<p>This step updates the OIDC provider Internet site document to reference the Domino OIDC provider you just created, completing the link between them.</p>
+<ol>
+<li>From the Domino Administrator, open the Domino Directory (names.nsf).</li>
+<li>Go to <strong>Configuration</strong>&rarr;<strong>Web</strong>&rarr;<strong>Internet Sites</strong>, choose the OIDC provider Internet site document you created, and click <strong>Edit Document</strong>.</li>
+<li>On the <strong>Basics</strong> tab, update the value of the <strong>Domino OIDC provider hostname</strong> field from <code>None</code> to <code>auth.company.com</code>.</li>
+<li>Save the document.</li>
+</ol>
+<!--Domino reference: *Creating a Domino OIDC provider* (Domino 14.5 documentation).-->
+
+<!--### 2b. Return to the OIDC Provider Site and select the provider
+
+Now that the provider exists, reopen the **OIDC Provider Site** document from step 1a (`names.nsf`), edit it, and on the **Basics** tab set:
+
+| Field | Value to set |
+| :--- | :--- |
+| Domino OIDC provider hostname | Change `None` to `auth.company.com` |
+
+Save the document. This is the orange box (3) in the step 1a screenshot. Leave this field as `None` on the OIDC Placeholder Site.-->
+
+<h3 id="4-register-an-oauth-client">4. Register an OAuth client</h3>
+<p>This step establishes a trusted relationship between your Domino server and an external application, enabling the application to use Domino for user authentication and API access authorization.</p>
+<ol>
+<li>Open the IdP Catalog (<code>idpcat.nsf</code>).</li>
+<li>Click the <strong>Registered OAuth Clients</strong> tab in the navigation, and then click <strong>Add OAuth Client</strong> in the header.</li>
+<li>
+<p>Fill out the fields under the <strong>Basics</strong> tab. Refer to the example values in the screenshot and the table.</p>
+<p><img alt="Registered OAuth Client document" src="../../assets/images/step-7-annotated.png" /></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">#</th>
+<th style="text-align: left;">Field</th>
+<th style="text-align: left;">Value to set</th>
+<th style="text-align: left;">Matches</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">Domino OIDC provider</td>
+<td style="text-align: left;"><code>auth.company.com</code></td>
+<td style="text-align: left;">Steps <a href="#1a-create-the-oidc-provider-internet-site-document">1a</a> / <a href="#2-create-the-domino-oidc-provider">2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">Name</td>
+<td style="text-align: left;">Any descriptive name (example <code>my-app-client</code>)</td>
+<td style="text-align: left;">-</td>
+</tr>
+<tr>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">Client ID</td>
+<td style="text-align: left;">Your client ID (example <code>my-app-client</code>)</td>
+<td style="text-align: left;">Used by your app when requesting a token</td>
+</tr>
+<tr>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">Authentication method</td>
+<td style="text-align: left;">Client secret basic (example)</td>
+<td style="text-align: left;">-</td>
+</tr>
+<tr>
+<td style="text-align: left;">5</td>
+<td style="text-align: left;">Client secret</td>
+<td style="text-align: left;"><code>&lt;CLIENT_SECRET&gt;</code></td>
+<td style="text-align: left;">Keep private; used by your app</td>
+</tr>
+<tr>
+<td style="text-align: left;">6</td>
+<td style="text-align: left;">Redirect URI(s)</td>
+<td style="text-align: left;">Your real login-flow destination (example <code>http://localhost:9080</code>)</td>
+<td style="text-align: left;">-</td>
+</tr>
+<tr>
+<td style="text-align: left;">7</td>
+<td style="text-align: left;">Audience(s)</td>
+<td style="text-align: left;"><code>&lt;AUDIENCE&gt;</code> - It can be any value you choose, for example <code>some-audience</code>.</td>
+<td style="text-align: left;">step <a href="#6-configure-domino-rest-api">6</a> <code>aud</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">8</td>
+<td style="text-align: left;">Scope(s)</td>
+<td style="text-align: left;"><code>openid email $DATA</code> (example)</td>
+<td style="text-align: left;">step <a href="#6-configure-domino-rest-api">6</a> <code>scope</code></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<ul>
+<li>For the <strong>Scope</strong>, <code>$DATA</code> lets the token access everything the user has rights to. Make sure to narrow it for per application access.</li>
+<li>For the <strong>Redirect URI</strong>, use your actual login destination.</li>
+</ul>
+</div>
+</li>
+</ol>
+<!--Domino reference: *Registering a new OAuth client* (Domino 14.5 documentation).-->
+
+<h3 id="5-configure-a-trusted-oidc-provider">5. Configure a trusted OIDC provider</h3>
+<p>This step allows Domino to accept tokens issued by the provider you just created.</p>
+<!--**Where:** IdP catalog (`idpcat.nsf`). Go to **OIDC** under **Trusted Identity Providers** and click **Add OIDC Provider**. This is the entry that tells Domino to accept tokens from the provider you just created.-->
+
+<ol>
+<li>Open the IdP Catalog (idpcat.nsf), and click the folder icon in the navigation to open the Workspace.</li>
+<li>Click <strong>OIDC</strong> under <strong>Trusted Identity Providers</strong>, and then click <strong>Add OIDC Provider</strong></li>
+<li>
+<p>In the OIDC Provider window, fill out the fields. Refer to the example values in the screenshot and the table.</p>
+<p><img alt="Trusted OIDC Provider document" src="../../assets/images/step-8-annotated.png" /></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">#</th>
+<th style="text-align: left;">Field</th>
+<th style="text-align: left;">Value to set</th>
+<th style="text-align: left;">Matches</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">Host names or addresses mapped to this site</td>
+<td style="text-align: left;">Example: <code>trustedsite.company.com</code><br><br>The OIDC placeholder site from step <a href="#1b-create-the-oidc-placeholder-internet-site-document">1b</a>, or your existing suitable site. The example lists the placeholder host here</td>
+<td style="text-align: left;">step <a href="#1b-create-the-oidc-placeholder-internet-site-document">1b</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">Provider name</td>
+<td style="text-align: left;"><code>auth.company.com</code></td>
+<td style="text-align: left;">steps <a href="#1a-create-the-oidc-provider-internet-site-document">1a</a>-<a href="#4-register-an-oauth-client">4</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">Base URL</td>
+<td style="text-align: left;"><code>https://auth.company.com/auth/protocol/oidc</code></td>
+<td style="text-align: left;">step <a href="#6-configure-domino-rest-api">6</a> <code>providerUrl</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">Trusted root</td>
+<td style="text-align: left;">The root CA that signed the provider's TLS certificate, for example <code>ISRG Root X1/Internet Security Research Group/US</code>.<br><br><strong>Make sure to select the correct value for the Trusted Root</strong>.</td>
+<td style="text-align: left;">-</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul>
+<li>Select the correct value for the <strong>Trusted Root</strong>. If using the Domino Micro CA, you must add that cert to certstore's "Trusted Roots" area before being able to select it in this list. If the wrong root is selected, Domino can't trust the provider's TLS certificate and tokens from the provider are rejected, even when the token contents look correct.</li>
+<li>The <strong>Web Login using OIDC</strong> section is for browser login and isn't needed for this setup unless you want browser login. It takes its own client ID, shown as <code>my-app-web-login</code>, separate from the client in step <a href="#4-register-an-oauth-client">4</a>.</li>
+</ul>
+</div>
+</li>
+</ol>
+<!--Domino reference: *Configuring trusted OIDC providers* (Domino 14.5 documentation).-->
+
+<h3 id="6-configure-domino-rest-api">6. Configure Domino REST API</h3>
+<p>This step configures Domino REST API to use the configured trusted OIDC provider.</p>
+<!--**Where:** a JSON file in the Domino REST API `keepconfig.d` directory. This is the REST API side of the trust. It's a file, not a Domino database document.-->
+
 <ol>
 <li>Create a JSON file using a text editor.</li>
 <li>
-<p>Copy the JSON object to the JSON file and set the values. Refer to the table for details.</p>
+<p>Copy the JSON object to the JSON file and replace the values with your own:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="nt">"oidc-idpcat"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"domino-oidc-idpcat"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"active"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"providerUrl"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://auth.company.com/auth/protocol/oidc"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"scope"</span><span class="p">:</span><span class="w"> </span><span class="s2">"$DATA"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"aud"</span><span class="p">:</span><span class="w"> </span><span class="s2">"some-audience"</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Field</th>
+<th style="text-align: left;">Required</th>
+<th style="text-align: left;">Set to</th>
+<th style="text-align: left;">Comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>active</code></td>
+<td style="text-align: left;">Optional</td>
+<td style="text-align: left;"><code>true</code><br><br>You can set it to <code>false</code> to temporarily disable the configuration without deleting it.</td>
+<td style="text-align: left;">-</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>providerUrl</code></td>
+<td style="text-align: left;">Yes</td>
+<td style="text-align: left;">Base URL of the Domino OIDC provider, including the OIDC path</td>
+<td style="text-align: left;">step <a href="#5-configure-a-trusted-oidc-provider">5</a> <strong>Base URL</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>scope</code></td>
+<td style="text-align: left;">Yes</td>
+<td style="text-align: left;">A scope expected in the token, such as <code>$DATA</code> or <code>email</code></td>
+<td style="text-align: left;">step <a href="#4-register-an-oauth-client">4</a> <strong>Scope(s)</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>aud</code></td>
+<td style="text-align: left;">Yes</td>
+<td style="text-align: left;">A string or array of strings of audiences expected in the token.</td>
+<td style="text-align: left;">step <a href="#4-register-an-oauth-client">4</a> <strong>Audience(s)</strong></td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p>Save the JSON file in the <code>keepconfig.d</code> directory with a name that shows its purpose, for example <code>oidc-domino145.json</code>.</p>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>Use a filename for the JSON file that reveals its purpose. To learn more on how JSON files in <code>keepconfig.d</code> are processed, see <a href="../../references/configuration/understandingconfig.html">Configuration management and overlay hierarchy</a>.</p>
+</div>
+</li>
+</ol>
+<h3 id="7-restart">7. Restart</h3>
+<p>Restart Domino and Domino REST API.</p>
+<h2 id="test-and-troubleshoot">Test and troubleshoot</h2>
+<p>To test your configuration, perform the following:</p>
+<ol>
+<li>Obtain a token from the Domino OIDC provider using the OAuth client you registered. <!--from step 3).--></li>
+<li>
+<p>Run the following command to call the test endpoint with the token you obtained:</p>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-H<span class="w"> </span><span class="s2">"Authorization: Bearer &lt;ACCESS_TOKEN&gt;"</span><span class="w"> </span>https://&lt;REST_API_HOST&gt;/api/v1/userinfo
+</code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul>
+<li><code>/api/v1/userinfo</code> needs no extra setup and shows login details. </li>
+<li>The host and port for <code>&lt;REST_API_HOST&gt;</code> depend on your Domino REST API deployment.</li>
+</ul>
+</div>
+</li>
+</ol>
+<p>If you encounter an error, refer to the following table for troubleshooting guidance.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Symptom / need</th>
+<th style="text-align: left;">Likely cause</th>
+<th style="text-align: left;">Check / fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Token rejected (invalid audience)</td>
+<td style="text-align: left;"><code>aud</code> mismatch</td>
+<td style="text-align: left;">Confirm the <strong>Audience(s)</strong> field in step <a href="#4-register-an-oauth-client">4</a> matches the <code>aud</code> value in step <a href="#6-configure-domino-rest-api">6</a>.<!--*Audience(s)* equals step 5 <code>aud</code> exactly--><br><br>Make sure to check for trailing slashes or case differences, as <code>aud</code> matching is an exact string comparison.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Token rejected (missing scope)</td>
+<td style="text-align: left;"><code>scope</code> not in token</td>
+<td style="text-align: left;"><!--Token requested with the scope in step 3; step 5 <code>scope</code> is one of them--> Request the token using the scope from step <a href="#4-register-an-oauth-client">4</a>, and confirm the step <a href="#6-configure-domino-rest-api">6</a> <code>scope</code> is included in that list.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Provider not found / validation fails</td>
+<td style="text-align: left;">Incorrect <code>providerUrl</code></td>
+<td style="text-align: left;">Confirm that <code>providerUrl</code> matches the <strong>Base URL</strong> from step <a href="#5-configure-a-trusted-oidc-provider">5</a> exactly, including <code>/auth/protocol/oidc</code> (with no trailing slash mismatch).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Token rejected (claims look valid) or TLS errors</td>
+<td style="text-align: left;">Wrong <strong>Trusted root</strong> in step <a href="#5-configure-a-trusted-oidc-provider">5</a>. For example, using <code>ISRG Root X1</code> when your certificate was issued by the Domino Micro CA.</td>
+<td style="text-align: left;"><strong>Trusted root</strong> must be the CA that signed the provider's TLS certificate.<br><br>Add a private CA, such as the Domino Micro CA, to <strong>Trusted Roots</strong> in <code>certstore.nsf</code> first, and then select it.<br><br>Verify each host name has a valid TLS certificate in <code>certstore.nsf</code>.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Need token validation details</td>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">Add <code>DEBUG_OIDCLogin=1</code> to <code>notes.ini</code> for basic logging.<br><br><strong>Security note</strong>: remove this setting once troubleshooting is done. Make sure to redact logs before sharing as those include token validation details.<!--**Remove it afterwards**: logs include token validation details. Redact before sharing.--></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">Important</p>
+<p>Never publish real client secrets, tokens, or audiences. Use placeholders instead, and redact sensitive values from logs and screenshots before sharing.</p>
+</div>
+<!--# Configure Domino REST API to use Domino 14.5 as OIDC provider
+
+## About this task
+
+This guide walks you through configuring HCL Domino 14.5 as an OIDC provider and setting up the Domino REST API to trust it on a single Domino server.
+
+## Before you begin
+
+- Ensure that Domino 14.5 is installed.
+- Ensure that Domino REST API v1.1.4 or later is installed.
+
+## Procedure
+
+!!! note
+
+    Make sure Internet site documents are enabled in the server document.
+
+1. Create two Internet site documents in the Domino Directory (`names.nsf`), one for the OIDC provider and another one as a placeholder website to trust it.
+
+    Domino requires at least one Internet site document mapped to the server to be configured for it to trust. The Internet site document for the OIDC provider cannot serve this role, so you need a second one.
+
+    The configured host names in the Internet site documents must point to the same server and also have usable TLS certificates in `certstore.nsf`.
+
+    For details on creating Internet site documents, see [Preparing the OIDC provider's Internet Site document](https://help.hcl-software.com/domino/14.5.0/admin/secu_configure_domino_as_oidc_provider.html?scLang=en#secu_configure_domino_as_oidc_provider__section_hll_1t5_ncc "Opens a new tab"){: target="_blank" rel="noopener noreferrer"}&nbsp;![link image](../../assets/images/external-link.svg){: style="height:15px;width:15px"} topic in the Domino documentation.
+
+    Expand the sections and use the following images as references when creating the Internet site documents.
+
+    ??? example "Example: Internet site document for OIDC Provider"
+
+        ![Domino OIDC Provider](../../assets/images/domino145oidc1.png)
+
+        ![Domino OIDC Provider](../../assets/images/domino145oidc2.png)
+
+        ![Domino OIDC Provider](../../assets/images/domino145oidc3.png)
+
+    ??? example "Example: Internet site document for placeholder client site"
+
+        ![Domino OIDC Provider](../../assets/images/domino145oidc4.png)
+
+        ![Domino OIDC Provider](../../assets/images/domino145oidc5.png)
+
+2. Create a Domino OIDC provider.
+
+    Refer to the procedure for [creating a Domino OIDC provider](https://help.hcl-software.com/domino/14.5.0/admin/secu_configure_domino_as_oidc_provider.html?scLang=en#secu_configure_domino_as_oidc_provider__section_mf1_1t5_ncc "Opens a new tab"){: target="_blank" rel="noopener noreferrer"}&nbsp;![link image](../../assets/images/external-link.svg){: style="height:15px;width:15px"} in the Domino documentation for specific details.
+
+    You can use the following example image as reference when creating the Domino OIDC provider.
+
+    ![Domino OIDC Provider](../../assets/images/domino145oidc6.png){: style="height:60%;width:60%"}
+
+3. Register an OAuth client.
+
+    Refer to the procedure for [registering a new OAuth client](https://help.hcl-software.com/domino/14.5.0/admin/secu_register_oauth_client.html "Opens a new tab"){: target="_blank" rel="noopener noreferrer"}&nbsp;![link image](../../assets/images/external-link.svg){: style="height:15px;width:15px"} in the Domino documentation for specific details.
+
+    You can use the following example image as reference when registering an OAuth client.
+
+    ![Registered OAuth Client](../../assets/images/domino145oidc7.png){: style="height:60%;width:60%"}
+
+    !!! tip
+
+        - For **Audience(s)**, you can set the value to any value as long as you use the same value later when configuring Domino REST API as shown in the example configuration below. 
+        - For **Scope(s)**, `$DATA` is useful for the Domino REST API as it allows you to access everything you have access rights to. You can also narrow it down to give per-app access.
+        - For **Redirect URI(s)**, you can set them to your actual login flow destination. 
+
+4. Configure a trusted OIDC provider.
+
+    Refer to the procedure for [configuring trusted OIDC providers](https://help.hcl-software.com/domino/14.5.0/admin/secu_config_http_bearer_auth_t.html?hl=configuring%2Ctrusted%2Coidc%2Cproviders "Opens a new tab"){: target="_blank" rel="noopener noreferrer"}&nbsp;![link image](../../assets/images/external-link.svg){: style="height:15px;width:15px"} in the Domino documentation for specific details.
+
+    You can use the following example image as reference when configuring the trusted OIDC provider.
+
+    ![Trusted OIDC provider](../../assets/images/domino145oidc8.png)
+
+5. Configure Domino REST API to use the configured trusted OIDC provider.
+
+    1. Create a JSON file using a text editor.
+    2. Copy the JSON object to the JSON file and set the values. Refer to the table for details.
+
+        <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">    </span><span class="nt">"oidc-idpcat"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">        </span><span class="nt">"domino-oidc-idpcat"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">            </span><span class="nt">"active"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
@@ -8006,49 +9129,29 @@
 <span class="w">    </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Items</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><code>active</code></td>
-<td style="text-align: left;"><strong>Optional</strong> - Can be useful for setting to <code>false</code> to temporarily disable something without deleting the config entirely.</td>
-</tr>
-<tr>
-<td style="text-align: left;"><code>providerUrl</code></td>
-<td style="text-align: left;">The base URL that includes the name of the OIDC Domino server.<br/><br/>Example: <code>https://auth.h.test.us/auth/protocol/oidc</code><br/>The provided example is based on the details in the example configuration shown in the example images.</td>
-</tr>
-<tr>
-<td style="text-align: left;"><code>scope</code></td>
-<td style="text-align: left;">A scope that is expected to be included in the token from the OIDC provider. For example, <code>$DATA</code>,<code>email</code>, etc.</td>
-</tr>
-<tr>
-<td style="text-align: left;"><code>aud</code></td>
-<td style="text-align: left;">A string or array of strings of audiences expected to be included in the token. Make sure to use the same value as set in the registered OAuth Client.</td>
-</tr>
-</tbody>
-</table>
-</li>
-<li>
-<p>Save the JSON file in the <code>keepconfig.d</code> directory.</p>
-<div class="admonition tip">
-<p class="admonition-title">Tip</p>
-<p>Use a filename for the JSON file that reveals its purpose. To learn more on how JSON files in <code>keepconfig.d</code> are processed, see <a href="../../references/configuration/understandingconfig.html">Configuration management and overlay hierarchy</a>.</p>
-</div>
-</li>
-</ol>
-</li>
-<li>
-<p>Restart Domino and Domino REST API.</p>
-</li>
-</ol>
-<h2 id="additional-information">Additional information</h2>
-<p>After completing the configuration, you can obtain a token from the Domino OIDC provider and use it to access Domino REST API endpoints. You can use the <code>/api/v1/userinfo</code> endpoint as a test endpoint since it does not require additional setup and has the benefit of showing you log in details.</p>
-<p>You can add <code>DEBUG_OIDCLogin=1</code> to <code>notes.ini</code> for basic logging that includes token validation details.</p>
+
+        | Items | Description |
+        | :--- | :--- |
+        | `active` | **Optional** - Can be useful for setting to `false` to temporarily disable something without deleting the config entirely. |
+        | `providerUrl` | The base URL that includes the name of the OIDC Domino server.<br/><br/>Example: `https://auth.h.test.us/auth/protocol/oidc`<br/>The provided example is based on the details in the example configuration shown in the example images. |
+        | `scope` | A scope that is expected to be included in the token from the OIDC provider. For example, `$DATA`,`email`, etc. |
+        | `aud` | A string or array of strings of audiences expected to be included in the token. Make sure to use the same value as set in the registered OAuth Client. |
+
+    3. Save the JSON file in the `keepconfig.d` directory.
+
+        !!! tip
+
+            Use a filename for the JSON file that reveals its purpose. To learn more on how JSON files in `keepconfig.d` are processed, see [Configuration management and overlay hierarchy](../../references/configuration/understandingconfig.md).
+
+6. Restart Domino and Domino REST API.
+
+## Additional information
+
+After completing the configuration, you can obtain a token from the Domino OIDC provider and use it to access Domino REST API endpoints. You can use the `/api/v1/userinfo` endpoint as a test endpoint since it does not require additional setup and has the benefit of showing you log in details.
+
+You can add `DEBUG_OIDCLogin=1` to `notes.ini` for basic logging that includes token validation details.
+
+---->
 
 
 
@@ -8069,7 +9172,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 3, 2026 11:55:32 UTC">November 3, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 9, 2026 15:48:10 UTC">December 9, 2026</span>
   </span>
 
     
