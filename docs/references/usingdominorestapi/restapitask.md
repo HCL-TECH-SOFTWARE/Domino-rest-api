@@ -2,11 +2,6 @@
 
 On Domino servers, you can load the Domino REST API by running `load restapi` in the Domino server console. To ensure that the REST API starts automatically whenever the server starts, which is recommended for production environments, add `restapi` to the `ServerTasks` entry in the `notes.ini` file. The launch of the Domino REST API is governed by the `KeepInstallDir` setting in `notes.ini`, which is set by the Domino REST API installer.
 
-<!-- prettier-ignore -->
-!!! caution
-
-    If you've configured `https` for the Domino REST API, modify the `notes.ini` setting `KeepManagementURL` to `https`. By default, this setting is `http://localhost:8889`. Not doing so will prevent the restapi task from starting.
-
 ## Domino REST API task commands
 
 ### Start and stop
@@ -86,7 +81,7 @@ The following are settings that can be set in the `notes.ini`.
 | :--- | :---- | :---- |
 | `KeepInstallDir` | required | Where Domino REST API is installed |
 | `KeepJavaHome` | optional | Use a different Java binary than the one in {dominoBin}/jvm |
-| `KeepManagementURL` | optional | Domino REST API management URL if different from http://localhost:8889 |
+| `KeepManagementURL` | not used | No longer used since Domino REST API v1.1. If set, it's ignored. See [What's new in v1.1](../../whatsnew/v1.1.2.md). |
 | `KeepNumAttachAttempts` | optional | Number of attempts to get status of Domino REST API launch (default 10). There is a 3-second interval between attempts. |
 | `KeepLaunchWaitSecs` | optional | Number of seconds to wait before executing Java command (default 0) |
 
@@ -100,7 +95,3 @@ The following are reserved settings that should only be used when directed by Su
 | `KeepCurlLogging` | optional | default `false`, prints curl commands to console |
 | `KeepAddinLogging` | optional | default `false`, prints debug statements for the restapi task |
 | `KeepJavaHeapInMB` | optional | Amount of heap memory in Megabytes that should be allocated to Domino REST API. |
-
-!!! danger "Keep the `KeepManagementURL` parameter current"
-
-    When configuring the REST API to use [TLS directly](../../howto/production/httpsprod.md), you need to update `KeepManagementURL` to use `https://` and the domain name your TLS certificate is issued to.

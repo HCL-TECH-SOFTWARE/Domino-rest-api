@@ -66,13 +66,7 @@ The procedure guides you in securing the ports to encrypt the communication betw
         - `TLSfile` must point to private key, while the `PEMCert` must point to the certificate chain. 
         - If you won't define a password, you must set the value of `TLSPassword` to `""`.
 
-4. Open `notes.ini` with a text editor and update the value of `KeepManagementURL` to start with `https://` followed by the server's host name the TLS certificate is issued for.
-
-    Example:
-
-    When the server's host name the TLS certificate is issued for is `domino.demo.com`, the new value of `KeepManagementURL` is `https://domino.demo.com:8889`. In case `KeepManagementURL` is missing from notes.ini, add it with the new value.
-
-5. On the Domino console, issue `tell restapi reload` to restart Domino REST API with the new configuration.
+4. On the Domino console, issue `tell restapi reload` to restart Domino REST API with the new configuration.
 
 ## Enable HTTPS using Domino Certificate Manager
 
